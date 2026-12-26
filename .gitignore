@@ -7,5 +7,3 @@ build_valgrind/
 .vscode/
 .idea/
 *.swp
-.coursetools/queue/
-.coursetools/off
